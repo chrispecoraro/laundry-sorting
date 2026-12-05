@@ -1,0 +1,15 @@
+ts,machine,load,socks_in,pairs_out,notes
+12/05/2026 03:03 AM,dryer a,L030300,26,12,"smells fine, nothing weird"
+2026-12-05 03:03,dryer a,L030301,8,4,kid's sock stuck in the drum
+2026-12-05 03:03,washer 2,L030302,16,8,collar looks worn out
+2026-12-05 03:03,Washer 2,L030303,20,10,"smells fine, nothing weird"
+2026-12-05T03:03:49,Washer 2,L030304,6,,one of the striped pair missing!!
+2026-12-05T03:03:49,Washer 1,L030305,9,4,one of the striped pair missing!!
+2026-12-05T03:03:49,Dryer A,L030306,150,6,
+12/05/2026 03:03 AM,Washer 2,L030307,26,12,small tear on the sleeve
+2026-12-05 03:03,washer 2,L030308,12,6,small tear on the sleeve
+12/05/2026 03:03 AM,dryer a,L030309,8,3,"towel snagged, loose thread"
+12/05/2026 03:03 AM,Dryer A,L030310,7 socks,3,small tear on the sleeve
+2026-12-05T03:03:49,washer1,L030311,12,6,one of the striped pair missing!!
+2026-12-05T03:03:49,WASHER 1,L030312,17,8,collar looks worn out
+2026-12-05T03:03:49,washer 2,L030313,24 socks,11,"towel snagged, loose thread"
