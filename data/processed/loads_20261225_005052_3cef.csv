@@ -1,0 +1,10 @@
+ts,machine,load,socks_in,pairs_out,notes
+2026-12-25 00:50,Washer 1,L005000,220,11,"smells fine, nothing weird"
+2026-12-25 00:50,Washer 2,L005001,11,5,kid's sock stuck in the drum
+2026-12-25T00:50:52,Washer 1,L005002,11,4,red tee faded bad
+2026-12-25 00:50,dryer a,L005003,12,5,
+2026-12-25 00:50,Dryer A,L005004,18,8,kid's sock stuck in the drum
+12/25/2026 12:50 AM,dryer a,L005005,13,6,kid's sock stuck in the drum
+2026-12-25 00:50,Dryer A,L005006,17,8,kid's sock stuck in the drum
+12/25/2026 12:50 AM,dryer a,L005007,20 socks,10,red tee faded bad
+2026-12-25T00:50:52,washer1,L005008,13,6,one of the striped pair missing!!
