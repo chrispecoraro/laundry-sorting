@@ -1,0 +1,11 @@
+ts,machine,load,socks_in,pairs_out,notes
+2026-12-26T04:15:31,dryer a,L041500,11,5,"smells fine, nothing weird"
+2026-12-26T04:15:31,washer 2,L041501,21 socks,10,all good
+2026-12-26 04:15,WASHER 1,L041502,150,,"smells fine, nothing weird"
+2026-12-26 04:15,WASHER 1,L041503,20 socks,,"towel snagged, loose thread"
+2026-12-26 04:15,Washer 1,L041504,20 socks,,
+2026-12-26 04:15,washer 2,L041505,18 socks,9,
+2026-12-26T04:15:31,Dryer A,L041506,18,9,kid's sock stuck in the drum
+2026-12-26T04:15:31,washer 2,L041507,16,8,collar looks worn out
+2026-12-26 04:15,Washer 2,L041508,26 socks,,
+2026-12-26T04:15:31,Washer 2,L041509,8,4,two blacks came out grey
