@@ -1,0 +1,21 @@
+ts,machine,load,socks_in,pairs_out,notes
+01/01/2027 12:11 AM,Washer 2,L001100,10 socks,,"smells fine, nothing weird"
+2027-01-01 00:11,Washer 2,L001101,21,10,small tear on the sleeve
+2027-01-01T00:11:27,washer1,L001102,23,11,"towel snagged, loose thread"
+01/01/2027 12:11 AM,Washer 1,L001103,10,,left sock gone again??
+01/01/2027 12:11 AM,WASHER 1,L001104,,11,small tear on the sleeve
+2027-01-01 00:11,Washer 2,L001105,21,10,
+2027-01-01T00:11:27,washer1,L001106,18 socks,8,
+2027-01-01 00:11,Washer 1,L001107,10 socks,,"smells fine, nothing weird"
+01/01/2027 12:11 AM,Washer 2,L001108,11,5,left sock gone again??
+2027-01-01 00:11,WASHER 1,L001109,180,9,left sock gone again??
+2027-01-01T00:11:27,Washer 2,L001110,10 socks,5,"towel snagged, loose thread"
+2027-01-01T00:11:27,WASHER 1,L001111,14,,"towel snagged, loose thread"
+2027-01-01 00:11,Washer 2,L001112,8 socks,,two blacks came out grey
+2027-01-01 00:11,dryer a,L001113,10,5,two blacks came out grey
+2027-01-01T00:11:27,dryer a,L001114,14,,red tee faded bad
+2027-01-01 00:11,dryer a,L001115,15,,one of the striped pair missing!!
+2027-01-01 00:11,dryer a,L001116,25,,collar looks worn out
+2027-01-01 00:11,Washer 2,L001117,14,,one of the striped pair missing!!
+2027-01-01T00:11:27,washer 2,L001118,8,4,kid's sock stuck in the drum
+01/01/2027 12:11 AM,washer 2,L001119,15 socks,7,all good
